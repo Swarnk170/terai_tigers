@@ -1,0 +1,4 @@
+import { createFileRoute } from '@tanstack/react-router';
+import { Website } from '@/components/franchise/website';
+import stadium from '@/assets/terai-stadium.asset.json';
+export const Route=createFileRoute('/')({head:()=>({meta:[{title:'Terai Tigers | Official Franchise Website'},{name:'description',content:'One franchise. Multiple seasons. One legacy. Explore the Terai Tigers squad, championship history and Terai Premier League seasons.'},{property:'og:title',content:'Terai Tigers — Unleash the Tiger'},{property:'og:description',content:'The official digital home of Terai Tigers. Explore our squad and championship legacy.'},{property:'og:type',content:'website'},{property:'og:image',content:stadium.url},{name:'twitter:image',content:stadium.url},{name:'twitter:card',content:'summary_large_image'}]}),component:()=> <Website/>});
